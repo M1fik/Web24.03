@@ -3,142 +3,169 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>IT WEBSITE - Главная</title>
-    <link rel="stylesheet" href="assets/styles/style.css">
+    <title>IT WEBSITE</title>
+    <link rel="stylesheet" href="./assets/styles/style.css">
 </head>
 <body>
 
-    <!-- ================= HEADER ================= -->
-    <header class="site-header">
-        <div class="header-container">
-            <button class="menu-toggle" aria-label="Открыть меню">
-                <span></span><span></span><span></span>
-            </button>
+    <header class="topbar">
+        <button type="button" class="topbar-menu-btn" aria-label="Открыть меню">
+            <img src="assets/icons/menu.webp" alt="Меню">
+        </button>
 
-            <a href="index.html" class="header-logo">IT WEBSITE</a>
-            
-            <nav class="header-nav">
-                <ul class="nav-list">
-                    <li><a href="#">Services</a></li>
-                    <li><a href="#">Media</a></li>
-                    <li><a href="#">Cases</a></li>
-                    <li><a href="#">FAQ</a></li>
-                    <li><a href="contacts.html">Contacts</a></li>
-                </ul>
-            </nav>
+        <a href="#top" class="brand-link">
+            <img src="assets/icons/it-website.png" alt="IT WEBSITE">
+        </a>
 
-            <div class="header-contacts">
-                <a href="tel:+71111111111" class="contact-link phone-link">
-                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#3563c2" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
-                    +7 (111) 111 11 11
-                </a>
-                <a href="tel:+71111111111" class="contact-link phone-link">+7 (111) 111 11 11</a>
-                <a href="mailto:itcompany@mail.com" class="contact-link">
-                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#3563c2" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
-                    itcompany@mail.com
-                </a>
-            </div>
+        <nav class="main-menu" aria-label="Основная навигация">
+            <ul class="main-menu__list">
+                <li><a class="main-menu__link" href="#services">Services</a></li>
+                <li><a class="main-menu__link" href="#media">Media</a></li>
+                <li><a class="main-menu__link" href="#cases">Cases</a></li>
+                <li><a class="main-menu__link" href="#faq">FAQ</a></li>
+                <li><a class="main-menu__link" href="#contacts">Contacts</a></li>
+            </ul>
+        </nav>
+
+        <div class="topbar-contacts">
+            <a href="tel:+71111111111" class="topbar-contacts__link topbar-contacts__link--phone">
+                <img src="assets/icons/phone_icon.png" alt="" class="topbar-contacts__icon">
+                <span>+7 (111) 111-11-11</span>
+            </a>
+            <a href="tel:+71111111111" class="topbar-contacts__link topbar-contacts__link--phone">
+                <span>+7 (111) 111-11-11</span>
+            </a>
+            <a href="mailto:itcompany@mail.com" class="topbar-contacts__link topbar-contacts__link--mail">
+                <img src="assets/icons/mail_icon.png" alt="" class="topbar-contacts__icon">
+                <span>itcompany@mail.com</span>
+            </a>
         </div>
     </header>
 
-    <!-- ================= MAIN ================= -->
-    <main class="main-content">
-        
-        <!-- HERO SECTION -->
-        <section class="hero">
-            
-            <!-- Контент (слева) -->
-            <div class="hero-content">
-                <h1 class="hero-title">
-                    Development of <span class="text-blue">mobile applications</span> and <span class="text-blue">web services</span> of any complexity
-                </h1>
-                <p class="hero-subtitle">
-                    We create mobile applications for iOS, Android that transfer your business to mobile applications of your customers' devices
-                </p>
+    <main id="top" class="page-content">
 
-                <div class="hero-form-wrapper">
-                    <h3 class="form-title">Leave your contacts and we will call you back within 30 minutes</h3>
-                    <form action="#" class="hero-form">
-                        <div class="form-fields">
-                            <div class="input-group">
-                                <label>Phone number</label>
-                                <div class="input-wrapper">
-                                    <span class="flag">🇰🇿</span>
-                                    <input type="tel" placeholder="+7 (111) 111-11-11" class="form-input">
-                                </div>
+        <section class="promo-section" id="hero">
+            <div class="promo-section__inner">
+                <div class="promo-section__lead">
+                    <h1 class="promo-section__heading">
+                        Development of <span class="accent-blue">mobile applications</span> and <span class="accent-blue">web services</span> of any complexity
+                    </h1>
+                    <p class="promo-section__description">
+                        We create mobile applications for iOS, Android that transfer your business to mobile applications of your customers' devices.
+                    </p>
+
+                    <div class="callback-box">
+                        <h3 class="callback-box__title">Leave your contacts and we will call you back within 30 minutes</h3>
+                        <form action="#" class="callback-form">
+                            <div class="field-item">
+                                <label class="field-item__label" for="client-phone">Phone number</label>
+                                <input class="field-item__input field-item__input--phone" type="tel" id="client-phone" name="phone" placeholder="+7 (111) 111-11-11">
                             </div>
-                            <div class="input-group">
-                                <label>Full name</label>
-                                <div class="input-wrapper">
-                                    <input type="text" placeholder="Иван Иванов" class="form-input">
-                                </div>
+                            <div class="field-item">
+                                <label class="field-item__label" for="client-name">Full name</label>
+                                <input class="field-item__input" type="text" id="client-name" name="name" placeholder="Иван Иванов">
                             </div>
-                        </div>
-                        <button type="submit" class="form-btn">Get consultation</button>
-                    </form>
+                            <button type="submit" class="action-btn">Get consultation</button>
+                        </form>
+                    </div>
+                </div>
+
+                <div class="showcase-grid" aria-hidden="true">
+                    <img src="assets/img/phone1.jpg" alt="" class="showcase-grid__shot">
+                    <img src="assets/img/phone2.jpg" alt="" class="showcase-grid__shot">
+                    <img src="assets/img/phone3.jpg" alt="" class="showcase-grid__shot">
+                    <img src="assets/img/phone4.jpg" alt="" class="showcase-grid__shot">
+                    <img src="assets/img/phone5.jpg" alt="" class="showcase-grid__shot">
+                    <img src="assets/img/phone6.jpg" alt="" class="showcase-grid__shot">
+                </div>
+            </div>
+        </section>
+
+        <section class="tech-overview" id="services">
+            <div class="tech-overview__details">
+                <h2 class="block-heading">Full development cycle</h2>
+                <p class="block-caption">We use proven technologies</p>
+
+                <div class="stack-list">
+                    <div class="stack-card">
+                        <h3 class="stack-card__title">Web</h3>
+                        <p class="stack-card__items">
+                            PHP <span class="slash">/</span> JavaScript <span class="slash">/</span> Node.JS <span class="slash">/</span> Web Socket <span class="slash">/</span> Socket.io <span class="slash">/</span> Vue.js <span class="slash">/</span>
+                            Nuxt <span class="slash">/</span> MySQL <span class="slash">/</span> Laravel <span class="slash">/</span> GO lang <span class="slash">/</span> Python
+                        </p>
+                    </div>
+
+                    <div class="stack-card">
+                        <h3 class="stack-card__title">Mobile</h3>
+                        <p class="stack-card__items">
+                            Swift <span class="slash">/</span> Kotlin <span class="slash">/</span> Alamofire <span class="slash">/</span> Firebase <span class="slash">/</span> CoreData <span class="slash">/</span> Room <span class="slash">/</span> Realm <span class="slash">/</span>
+                            Coroutine <span class="slash">/</span> RxJava <span class="slash">/</span> RxSwift <span class="slash">/</span> Unit Test <span class="slash">/</span> Navigation
+                        </p>
+                    </div>
                 </div>
             </div>
 
-            <!-- Картинки (справа) -->
-            <div class="hero-art" aria-hidden="true">
-                <div class="phone phone-right-up"><img src="assets/img/right_up.jpg" alt=""></div>
-                <div class="phone phone-right-midle"><img src="assets/img/right_midle.jpg" alt=""></div>
-                <div class="phone phone-left-up"><img src="assets/img/left_up.jpg" alt=""></div>
-                <div class="phone phone-right-bot"><img src="assets/img/right_bot.jpg" alt=""></div>
-                <div class="phone phone-left-bot"><img src="assets/img/left_bot.jpg" alt=""></div>
-                <div class="phone phone-left-midle"><img src="assets/img/left_midle.jpg" alt=""></div>
+            <div class="tech-overview__directions">
+                <ul class="direction-list">
+                    <li class="direction-list__item"><a href="#">iOS development</a></li>
+                    <li class="direction-list__item"><a href="#">Android development</a></li>
+                    <li class="direction-list__item"><a href="#">Web development</a></li>
+                    <li class="direction-list__item"><a href="#">UI/UX design</a></li>
+                    <li class="direction-list__item"><a href="#">Testing</a></li>
+                    <li class="direction-list__item"><a href="#">Launch</a></li>
+                    <li class="direction-list__item"><a href="#">IT consulting</a></li>
+                </ul>
             </div>
-            
         </section>
-
-        <hr class="section-divider">
 
     </main>
 
-    <!-- ================= FOOTER ================= -->
-    <footer class="site-footer">
-        <div class="footer-container">
-            <h2 class="footer-logo">IT WEBSITE</h2>
-            
-            <div class="footer-grid">
-                <div class="footer-col">
-                    <div class="footer-col-title">
-                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#8B9DB5" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
-                        Contact nums
-                    </div>
-                    <a href="tel:+77783859026" class="footer-link">+7 (778) 385 90 26</a>
-                </div>
-                
-                <div class="footer-col">
-                    <div class="footer-col-title">
-                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#8B9DB5" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
-                        Post
-                    </div>
-                    <a href="mailto:mail@mail.com" class="footer-link">mail@mail.com</a>
-                </div>
+    <footer class="site-footer" id="contacts">
+        <div class="site-footer__brand">
+            <img src="assets/icons/it-website-footer.png" alt="IT WEBSITE">
+        </div>
 
-                <div class="footer-col">
-                    <div class="footer-col-title">
-                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#8B9DB5" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-                        Adress
-                    </div>
-                    <span class="footer-text">City city, steet st. 90</span>
-                </div>
-
-                <div class="footer-col">
-                    <div class="footer-col-title">
-                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#8B9DB5" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
-                        Leave a request
-                    </div>
-                    <a href="#" class="footer-link">Leave a request</a>
-                </div>
+        <div class="site-footer__grid">
+            <div class="footer-col">
+                <span class="footer-col__caption">
+                    <img src="assets/icons/phone_icon.png" alt="" class="footer-col__icon">
+                    <span>Contact nums</span>
+                </span>
+                <a href="tel:+77783659026" class="footer-col__data">+7 (778) 385 90 26</a>
             </div>
-
-            <div class="footer-bottom">
-                <img src="assets/icons/Vector We work throughout world.png" alt="Vector" class="footer-vector">
-                <span>We work throughout world</span>
+            <div class="footer-col">
+                <span class="footer-col__caption">
+                    <img src="assets/icons/mail_icon.png" alt="" class="footer-col__icon">
+                    <span>Post</span>
+                </span>
+                <a href="mailto:mail@mail.com" class="footer-col__data">mail@mail.com</a>
+            </div>
+            <div class="footer-col">
+                <span class="footer-col__caption">
+                    <svg class="footer-col__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                        <path d="M12 21s7-5.35 7-11.2A7 7 0 0 0 5 9.8C5 15.65 12 21 12 21z"/>
+                        <circle cx="12" cy="9.8" r="2.5"/>
+                    </svg>
+                    <span>Address</span>
+                </span>
+                <span class="footer-col__data">City city, street st. 90</span>
+            </div>
+            <div class="footer-col">
+                <span class="footer-col__caption">
+                    <svg class="footer-col__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                        <path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8l-5-5z"/>
+                        <path d="M14 3v5h5"/>
+                    </svg>
+                    <span>Leave a request</span>
+                </span>
+                <a href="#hero" class="footer-col__data">Leave a request</a>
             </div>
         </div>
+
+        <p class="site-footer__note">
+            <img src="assets/icons/Vector We work throughout world.png" alt="" class="site-footer__world-icon">
+            <span>We work throughout world</span>
+        </p>
     </footer>
 
 </body>

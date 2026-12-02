@@ -2,7 +2,7 @@
 @import "./global.css";
 @import "./utils.css";
 
-/* ================= ШАПКА ================= */
+/*  ШАПКА  */
 .topbar {
     position: sticky;
     top: 24px;
@@ -93,7 +93,7 @@
     object-fit: contain;
 }
 
-/* ================= ПЕРВЫЙ ЭКРАН (HERO) ================= */
+/*  ПЕРВЫЙ ЭКРАН (HERO)  */
 .promo-section {
     position: relative;
     width: 100%;
@@ -220,7 +220,7 @@
     border-radius: 20px;
 }
 
-/* ================= ВТОРОЙ ЭКРАН (УСЛУГИ) ================= */
+/*  ВТОРОЙ ЭКРАН (УСЛУГИ)  */
 .tech-overview {
     width: 100%;
     max-width: 1124px;
@@ -312,7 +312,7 @@
     background: url("../icons/right_arrow.png") center / contain no-repeat;
 }
 
-/* ================= ПОДВАЛ ================= */
+/*  ПОДВАЛ  */
 .site-footer {
     width: calc(100% - 40px);
     max-width: 1224px;
@@ -388,7 +388,7 @@
     object-fit: contain;
 }
 
-/* ================= АДАПТИВ: НОУТБУК (<= 1024px) ================= */
+/*  АДАПТИВ: НОУТБУК (<= 1024px)  */
 @media (max-width: 1024px) {
     .topbar {
         gap: 15px;
@@ -424,7 +424,7 @@
     }
 }
 
-/* ================= АДАПТИВ: ПЛАНШЕТ (<= 768px) ================= */
+/*  АДАПТИВ: ПЛАНШЕТ (<= 768px)  */
 @media (max-width: 768px) {
     .topbar {
         position: relative;
@@ -570,7 +570,7 @@
     }
 }
 
-/* ================= АДАПТИВ: МОБИЛЬНЫЙ (<= 426px) ================= */
+/*  АДАПТИВ: МОБИЛЬНЫЙ (<= 426px)  */
 @media (max-width: 426px) {
     .topbar {
         position: sticky;

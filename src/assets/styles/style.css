@@ -349,7 +349,7 @@
 /*  ПОДВАЛ  */
 .site-footer {
   width: calc(100% - 40px);
-  max-width: 1224px;
+  max-width: 1300px;
   margin: auto auto 24px;
   padding: 24px;
   background-color: var(--clr-dark);
